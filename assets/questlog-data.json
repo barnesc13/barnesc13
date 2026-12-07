@@ -7,12 +7,12 @@
   "coverage": "Includes only counts GitHub exposes publicly, including private contribution aggregates if enabled by the user. No private repository details are accessed.",
   "streakDefinition": "Consecutive active GitHub calendar dates within the displayed 182-day window; a zero on the partial current day is still pending.",
   "requestedWindow": {
-    "start": "2026-06-08",
-    "end": "2026-12-06",
+    "start": "2026-06-09",
+    "end": "2026-12-07",
     "definition": "182 consecutive GitHub calendar dates; end date selected in UTC, current day partial.",
-    "total": 6234,
+    "total": 6232,
     "days": 182,
-    "activeDays": 172,
+    "activeDays": 171,
     "bestStreak": 94,
     "bestStreakEnd": "2026-11-30",
     "currentStreakAllowTodayPending": 0,
@@ -21,10 +21,6 @@
     "peakCount": 1150
   },
   "last26Weeks": [
-    {
-      "date": "2026-06-08",
-      "count": 2
-    },
     {
       "date": "2026-06-09",
       "count": 0
@@ -747,6 +743,10 @@
     },
     {
       "date": "2026-12-06",
+      "count": 0
+    },
+    {
+      "date": "2026-12-07",
       "count": 0
     }
   ]
